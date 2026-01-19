@@ -30,7 +30,7 @@ attrs==25.3.0
     # via
     #   jsonschema
     #   referencing
-azure-core==1.35.0
+azure-core==1.38.0
     # via azure-storage-blob
 azure-storage-blob==12.26.0
     # via elementary-data
@@ -232,6 +232,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.0
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
@@ -525,7 +527,6 @@ shellingham==1.5.4
     # via typer
 six==1.17.0
     # via
-    #   azure-core
     #   dagster
     #   isodate
     #   oauth2client
