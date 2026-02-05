@@ -232,6 +232,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.1
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
@@ -386,7 +388,7 @@ proto-plus==1.26.1
     #   google-cloud-aiplatform
     #   google-cloud-dataproc
     #   google-cloud-resource-manager
-protobuf==6.32.0
+protobuf==6.33.5
     # via
     #   dagster
     #   dbt-adapters
