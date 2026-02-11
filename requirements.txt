@@ -55,7 +55,7 @@ certifi==2025.8.3
     #   httpcore
     #   httpx
     #   requests
-cffi==1.17.1
+cffi==2.0.0
     # via cryptography
 charset-normalizer==3.4.3
     # via requests
@@ -72,7 +72,7 @@ colorama==0.4.6
     # via dbt-common
 coloredlogs==14.0
     # via dagster
-cryptography==45.0.6
+cryptography==46.0.5
     # via azure-storage-blob
 daff==1.4.2
     # via dbt-core
@@ -232,6 +232,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.1
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
