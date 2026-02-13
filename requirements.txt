@@ -232,6 +232,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.1
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
@@ -548,7 +550,7 @@ sqlglot[rs]==27.10.0
     # via dagster-dbt
 sqlglotrs==0.6.1
     # via sqlglot
-sqlparse==0.5.3
+sqlparse==0.5.4
     # via dbt-core
 starlette==0.47.3
     # via
