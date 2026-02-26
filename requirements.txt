@@ -11,6 +11,12 @@ agate==1.9.1
     #   dbt-adapters
     #   dbt-common
     #   dbt-core
+aiohappyeyeballs==2.6.1
+    # via aiohttp
+aiohttp==3.13.3
+    # via google-genai
+aiosignal==1.4.0
+    # via aiohttp
 alembic==1.16.5
     # via dagster
 alive-progress==2.3.1
@@ -28,6 +34,7 @@ anyio==4.10.0
     #   watchfiles
 attrs==25.3.0
     # via
+    #   aiohttp
     #   jsonschema
     #   referencing
 azure-core==1.35.0
@@ -48,8 +55,6 @@ botocore==1.40.21
     # via
     #   boto3
     #   s3transfer
-cachetools==5.5.2
-    # via google-auth
 certifi==2025.8.3
     # via
     #   httpcore
@@ -73,7 +78,9 @@ colorama==0.4.6
 coloredlogs==14.0
     # via dagster
 cryptography==45.0.6
-    # via azure-storage-blob
+    # via
+    #   azure-storage-blob
+    #   google-auth
 daff==1.4.2
     # via dbt-core
 dagster==1.11.8
@@ -133,6 +140,8 @@ dbt-semantic-interfaces==0.9.0
     # via dbt-core
 deepdiff==7.0.1
     # via dbt-common
+distro==1.9.0
+    # via google-genai
 docstring-parser==0.17.0
     # via
     #   dagster
@@ -143,6 +152,10 @@ fastjsonschema==2.21.2
     # via nbformat
 filelock==3.19.1
     # via dagster
+frozenlist==1.8.0
+    # via
+    #   aiohttp
+    #   aiosignal
 fsspec==2025.7.0
     # via universal-pathlib
 google-api-core[grpc]==2.25.1
@@ -158,7 +171,7 @@ google-api-core[grpc]==2.25.1
     #   pandas-gbq
 google-api-python-client==2.179.0
     # via dagster-gcp
-google-auth==2.40.3
+google-auth[requests]==2.48.0
     # via
     #   dbt-bigquery
     #   google-api-core
@@ -180,7 +193,7 @@ google-auth-oauthlib==1.2.2
     # via
     #   pandas-gbq
     #   pydata-google-auth
-google-cloud-aiplatform==1.111.0
+google-cloud-aiplatform==1.133.0
     # via dbt-bigquery
 google-cloud-bigquery[pandas]==3.36.0
     # via
@@ -208,7 +221,7 @@ google-crc32c==1.7.1
     # via
     #   google-cloud-storage
     #   google-resumable-media
-google-genai==1.32.0
+google-genai==1.64.0
     # via google-cloud-aiplatform
 google-resumable-media==2.7.2
     # via
@@ -232,6 +245,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.2
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
@@ -324,7 +339,9 @@ more-itertools==10.7.0
 msgpack==1.1.1
     # via mashumaro
 multidict==6.6.4
-    # via yarl
+    # via
+    #   aiohttp
+    #   yarl
 nbformat==5.10.4
     # via dbt-bigquery
 networkx==2.8.8
@@ -338,7 +355,6 @@ numpy==1.26.4
     #   elementary-data
     #   pandas
     #   pandas-gbq
-    #   shapely
 oauth2client==4.1.3
     # via dagster-gcp
 oauthlib==3.3.1
@@ -379,7 +395,9 @@ platformdirs==4.4.0
 posthog==2.5.0
     # via elementary-data
 propcache==0.3.2
-    # via yarl
+    # via
+    #   aiohttp
+    #   yarl
 proto-plus==1.26.1
     # via
     #   google-api-core
@@ -487,6 +505,7 @@ requests==2.32.5
     #   dbt-core
     #   elementary-data
     #   google-api-core
+    #   google-auth
     #   google-cloud-bigquery
     #   google-cloud-storage
     #   google-genai
@@ -519,8 +538,6 @@ ruamel-yaml-clib==0.2.12
     # via ruamel-yaml
 s3transfer==0.13.1
     # via boto3
-shapely==2.1.1
-    # via google-cloud-aiplatform
 shellingham==1.5.4
     # via typer
 six==1.17.0
@@ -534,7 +551,9 @@ six==1.17.0
 slack-sdk==3.36.0
     # via elementary-data
 sniffio==1.3.1
-    # via anyio
+    # via
+    #   anyio
+    #   google-genai
 snowplow-tracker==1.1.0
     # via dbt-core
 soupsieve==2.8
@@ -580,6 +599,7 @@ typer==0.17.3
     # via dagster-dbt
 typing-extensions==4.15.0
     # via
+    #   aiosignal
     #   alembic
     #   anyio
     #   azure-core
@@ -629,7 +649,9 @@ websockets==15.0.1
     #   google-genai
     #   uvicorn
 yarl==1.20.1
-    # via gql
+    # via
+    #   aiohttp
+    #   gql
 zipp==3.23.0
     # via importlib-metadata
 
