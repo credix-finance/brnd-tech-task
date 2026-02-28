@@ -232,6 +232,8 @@ graphql-core==3.2.6
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
+greenlet==3.3.0
+    # via sqlalchemy
 grpc-google-iam-v1==0.14.2
     # via
     #   google-cloud-dataproc
@@ -412,7 +414,7 @@ pyarrow==21.0.0
     #   db-dtypes
     #   google-cloud-bigquery
     #   pandas-gbq
-pyasn1==0.6.1
+pyasn1==0.6.2
     # via
     #   oauth2client
     #   pyasn1-modules
